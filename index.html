@@ -404,7 +404,72 @@ footer{padding:8px 0 34px;color:var(--muted);font-size:14.5px;display:flex;justi
         <div><b>Fleet</b>50 own trailers · Since 2017</div>
       </div>
     </div>
-    <footer>
+    
+<style>
+.pro{padding:70px 20px;max-width:1180px;margin:0 auto;font-family:inherit}
+.pro h2{font-size:clamp(28px,4vw,44px);margin:0 0 10px;color:#0a1e42}
+.pro .sub{color:#5a6b84;margin:0 0 34px;font-size:18px}
+.clients{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px}
+.client{background:#fff;border:1px solid #e3e9f2;border-top:4px solid #ff7a1a;border-radius:14px;padding:26px 16px;text-align:center;font-weight:800;color:#0a1e42;font-size:19px;box-shadow:0 6px 20px rgba(10,30,66,.06)}
+.client span{display:block;font-weight:500;color:#7a8aa3;font-size:14px;margin-top:6px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;background:#0a1e42;border-radius:20px;padding:44px 30px;text-align:center}
+.stat b{font-size:56px;color:#ff7a1a;display:block;line-height:1}
+.stat span{color:#cfe0f5;font-size:16px}
+.reviewbox{background:#fff8ec;border:1px solid #ffe1b3;border-radius:20px;padding:40px;text-align:center}
+.reviewbox .stars{font-size:40px;color:#f5a623;letter-spacing:6px}
+.reviewbox b{font-size:30px;color:#0a1e42}
+.rateform{background:#fff;border:1px solid #e3e9f2;border-radius:20px;padding:36px;box-shadow:0 14px 40px rgba(10,30,66,.08)}
+.rateform .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-bottom:16px}
+.rateform select,.rateform input{width:100%;padding:15px;border:1.5px solid #cfdaea;border-radius:10px;font-size:16px}
+.dlbtn{display:inline-block;background:#0a1e42;color:#fff;padding:16px 34px;border-radius:12px;font-weight:700;text-decoration:none}
+</style>
+<section class="pro" id="clients">
+<h2>Trusted by factories we serve</h2><p class="sub">ZNS and AMB — one team, moving import containers port to factory.</p>
+<div class="clients">
+<div class="client">FF STEEL<span>Steel</span></div><div class="client">ISMAIL INDUSTRIES<span>Food &amp; confectionery</span></div>
+<div class="client">TUFAIL CHEMICAL<span>Chemical industries</span></div><div class="client">SIGMA REFRIGERATION<span>Refrigeration</span></div>
+<div class="client">FAHAD HAMMAD<span>Oil &amp; ghee mills</span></div><div class="client">HAMDARD<span>Herbal &amp; healthcare</span></div>
+</div></section>
+<section class="pro"><div class="stats">
+<div class="stat"><b data-count="50">0</b><span>Own trailers</span></div>
+<div class="stat"><b data-count="2017">0</b><span>Operating since</span></div>
+<div class="stat"><b data-count="2">0</b><span>Ports — Karachi &amp; Port Qasim</span></div>
+<div class="stat"><b data-count="3">0</b><span>Regions — Lahore, Punjab, KPK</span></div>
+</div></section>
+<section class="pro"><div class="reviewbox">
+<div class="stars">★★★★★</div><b>4.5 on Google</b>
+<p class="sub" style="margin:10px 0 22px">Rated by our customers on Google — 8 reviews and growing.</p>
+<a class="dlbtn btn" href="https://www.google.com/maps/place/?q=place_id:1859621781746014" target="_blank" rel="noopener">Read our Google reviews</a>
+</div></section>
+<section class="pro" style="text-align:center">
+<h2>Company profile</h2><p class="sub">Our full 14-page company profile — fleet, clients, coverage and leadership.</p>
+<a class="dlbtn btn" href="/ZNS-Logistics-Company-Profile.pdf" download>Download company profile (PDF)</a>
+</section>
+<section class="pro">
+<h2>Get a rate in one minute</h2><p class="sub">Choose your shipment — it opens WhatsApp with everything filled in.</p>
+<div class="rateform"><div class="row">
+<select id="rf-port"><option>Karachi Port</option><option>Port Qasim</option></select>
+<input id="rf-city" placeholder="Factory city (e.g. Lahore)">
+<select id="rf-size"><option>40ft container</option><option>20ft container</option><option>40ft reefer</option><option>20ft reefer</option></select>
+</div>
+<a class="dlbtn btn" style="background:#25d366" href="#" onclick="var m='Hello, I need a rate: '+document.getElementById('rf-size').value+' from '+document.getElementById('rf-port').value+' to '+(document.getElementById('rf-city').value||'my factory')+'.';window.open('https://wa.me/923000411895?text='+encodeURIComponent(m));return false">Send on WhatsApp</a>
+</div></section>
+<script>
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);
+const end=+e.target.dataset.count,t0=performance.now();
+const tick=t=>{const p=Math.min(1,(t-t0)/1400);e.target.textContent=Math.round(end*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(tick)};
+requestAnimationFrame(tick)}),{threshold:.4});
+document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+</script>
+
+<section class="pro" id="location">
+<h2>Visit our office</h2><p class="sub">Plot-23 B, Hawksbay Road, Karachi — near Mama Yard, Bismillah Market.</p>
+<div style="border-radius:20px;overflow:hidden;border:1px solid #e3e9f2;box-shadow:0 14px 40px rgba(10,30,66,.08)">
+<iframe title="ZNS Logistics office location" src="https://www.google.com/maps?q=place_id:1859621781746014&output=embed" width="100%" height="420" style="border:0;display:block" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div>
+<p style="margin-top:20px"><a class="dlbtn btn" href="https://www.google.com/maps/dir/?api=1&destination=place_id:1859621781746014" target="_blank" rel="noopener">Get directions</a></p>
+</section>
+<footer>
       <span>© 2026 ZNS Logistics, Karachi. Port to factory, one run.</span>
       <span><a href="karachi-port-to-lahore-container-transport/">Karachi → Lahore</a> · <a href="reefer-container-transport-karachi/">Reefer transport</a> · <a href="port-to-factory-container-shifting/">Port-to-factory</a></span>
     </footer>
