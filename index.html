@@ -412,9 +412,9 @@ footer{padding:8px 0 34px;color:var(--muted);font-size:14.5px;display:flex;justi
 .clients{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px}
 .client{background:#fff;border:1px solid #e3e9f2;border-top:4px solid #ff7a1a;border-radius:14px;padding:26px 16px;text-align:center;font-weight:800;color:#0a1e42;font-size:19px;box-shadow:0 6px 20px rgba(10,30,66,.06)}
 .client span{display:block;font-weight:500;color:#7a8aa3;font-size:14px;margin-top:6px}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;background:#0a1e42;border-radius:20px;padding:44px 30px;text-align:center}
-.stat b{font-size:56px;color:#ff7a1a;display:block;line-height:1}
-.stat span{color:#cfe0f5;font-size:16px}
+.pstats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px;background:#0a1e42;border-radius:20px;padding:44px 30px;text-align:center}
+.pstat b{font-size:clamp(36px,6vw,56px);color:#ff7a1a;display:block;line-height:1}
+.pstat span{color:#cfe0f5;font-size:16px}
 .reviewbox{background:#fff8ec;border:1px solid #ffe1b3;border-radius:20px;padding:40px;text-align:center}
 .reviewbox .stars{font-size:40px;color:#f5a623;letter-spacing:6px}
 .reviewbox b{font-size:30px;color:#0a1e42}
@@ -430,11 +430,11 @@ footer{padding:8px 0 34px;color:var(--muted);font-size:14.5px;display:flex;justi
 <div class="client">TUFAIL CHEMICAL<span>Chemical industries</span></div><div class="client">SIGMA REFRIGERATION<span>Refrigeration</span></div>
 <div class="client">FAHAD HAMMAD<span>Oil &amp; ghee mills</span></div><div class="client">HAMDARD<span>Herbal &amp; healthcare</span></div>
 </div></section>
-<section class="pro"><div class="stats">
-<div class="stat"><b data-count="50">0</b><span>Own trailers</span></div>
-<div class="stat"><b data-count="2017">0</b><span>Operating since</span></div>
-<div class="stat"><b data-count="2">0</b><span>Ports — Karachi &amp; Port Qasim</span></div>
-<div class="stat"><b data-count="3">0</b><span>Regions — Lahore, Punjab, KPK</span></div>
+<section class="pro"><div class="pstats">
+<div class="pstat"><b data-count="50">0</b><span>Own trailers</span></div>
+<div class="pstat"><b data-count="2017">0</b><span>Operating since</span></div>
+<div class="pstat"><b data-count="2">0</b><span>Ports — Karachi &amp; Port Qasim</span></div>
+<div class="pstat"><b data-count="3">0</b><span>Regions — Lahore, Punjab, KPK</span></div>
 </div></section>
 <section class="pro"><div class="reviewbox">
 <div class="stars">★★★★★</div><b>4.8 on Google</b>
@@ -561,5 +561,6 @@ figure{overflow:hidden}
 <script>
 document.querySelectorAll('.chip .ripple').forEach(e=>e.remove());
 </script>
+<style>.stat{overflow:hidden}.stat b{font-size:clamp(22px,6vw,44px);white-space:nowrap}</style>
 </body>
 </html>
