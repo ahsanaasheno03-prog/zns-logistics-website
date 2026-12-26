@@ -464,8 +464,12 @@ document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
 
 <section class="pro" id="location">
 <h2>Visit our office</h2><p class="sub">Plot-23 B, Hawksbay Road, Karachi — near Mama Yard, Bismillah Market.</p>
-<div style="border-radius:20px;overflow:hidden;border:1px solid #e3e9f2;box-shadow:0 14px 40px rgba(10,30,66,.08)">
+<div style="position:relative;border-radius:20px;overflow:hidden;border:1px solid #e3e9f2;box-shadow:0 14px 40px rgba(10,30,66,.08)">
 <iframe title="ZNS Logistics office location" src="https://www.google.com/maps?q=24.866246,66.942129(ZNS%20Logistics)&z=16&output=embed" width="100%" height="420" style="border:0;display:block" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+<div style="position:absolute;left:50%;top:50%;transform:translate(-50%,-100%);pointer-events:none;text-align:center;z-index:2">
+<div style="background:#0a1e42;color:#fff;font-weight:800;padding:10px 18px;border-radius:12px;border:3px solid #ff7a1a;box-shadow:0 12px 30px rgba(0,0,0,.35);font-size:17px;white-space:nowrap">ZNS LOGISTICS</div>
+<div style="width:0;height:0;margin:0 auto;border-left:14px solid transparent;border-right:14px solid transparent;border-top:22px solid #0a1e42"></div>
+<div style="width:18px;height:18px;margin:-4px auto 0;background:#ff7a1a;border:4px solid #0a1e42;border-radius:50%"></div></div>
 </div>
 <p style="margin-top:20px"><a class="dlbtn btn" href="https://www.google.com/maps/dir/?api=1&destination=24.866246,66.942129" target="_blank" rel="noopener">Get directions</a></p>
 </section>
