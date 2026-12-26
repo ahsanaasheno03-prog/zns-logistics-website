@@ -447,5 +447,39 @@ var io=new IntersectionObserver(function(entries){
 },{threshold:.12});
 document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
 </script>
+
+<style>
+/* VIP clicks sample */
+html{scroll-behavior:smooth}
+.btn,.hero-cta a,button{position:relative;overflow:hidden;transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s ease,filter .25s ease!important;will-change:transform}
+.btn:hover,button:hover{transform:translateY(-3px) scale(1.03);box-shadow:0 14px 34px rgba(10,30,66,.28);filter:brightness(1.06)}
+.btn:active,button:active{transform:translateY(0) scale(.96);box-shadow:0 4px 12px rgba(10,30,66,.2)}
+.btn::after{content:"";position:absolute;top:0;left:-80%;width:55%;height:100%;background:linear-gradient(105deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);transition:left .55s ease;pointer-events:none}
+.btn:hover::after{left:130%}
+.ripple{position:absolute;border-radius:50%;background:rgba(255,255,255,.55);transform:scale(0);animation:rip .6s ease-out forwards;pointer-events:none}
+@keyframes rip{to{transform:scale(4);opacity:0}}
+nav a{position:relative;transition:color .25s ease}
+nav a::after{content:"";position:absolute;left:0;bottom:-6px;height:3px;width:0;background:#ff7a1a;border-radius:3px;transition:width .3s ease}
+nav a:hover::after{width:100%}
+.card,.service,.fleet-card,figure{transition:transform .35s cubic-bezier(.34,1.4,.64,1),box-shadow .35s ease}
+.card:hover,.service:hover,figure:hover{transform:translateY(-6px);box-shadow:0 20px 44px rgba(10,30,66,.18)}
+img{transition:transform .5s ease}
+figure:hover img{transform:scale(1.05)}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .7s ease,transform .7s cubic-bezier(.22,1,.36,1)}
+.reveal.in{opacity:1;transform:none}
+</style>
+<script>
+document.querySelectorAll('.btn,button').forEach(el=>{
+ el.addEventListener('click',e=>{
+  const r=el.getBoundingClientRect(),d=Math.max(r.width,r.height);
+  const s=document.createElement('span');s.className='ripple';
+  s.style.width=s.style.height=d+'px';
+  s.style.left=(e.clientX-r.left-d/2)+'px';s.style.top=(e.clientY-r.top-d/2)+'px';
+  el.appendChild(s);setTimeout(()=>s.remove(),650);
+ });
+});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('section,figure,.card').forEach(el=>{el.classList.add('reveal');io.observe(el)});
+</script>
 </body>
 </html>
