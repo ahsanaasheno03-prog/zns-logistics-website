@@ -118,10 +118,10 @@ section{padding:64px 0 8px}
 .step p{color:var(--muted);font-size:15.5px}
 
 /* gallery */
-.gallery{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:none}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
 .gallery::-webkit-scrollbar{display:none}
-.gallery figure{flex:0 0 min(78vw,520px);scroll-snap-align:start;border-radius:28px;overflow:hidden;position:relative}
-.gallery img{width:100%;height:340px;object-fit:cover}
+.gallery figure{border-radius:20px;overflow:hidden;position:relative;background:var(--sand)}
+.gallery img{width:100%;height:210px;object-fit:cover;background:var(--sand)}
 .gallery figcaption{position:absolute;left:14px;bottom:14px;background:rgba(12,14,17,.85);color:#fff;font-weight:700;font-size:14.5px;border-radius:999px;padding:8px 15px}
 
 /* people */
@@ -190,7 +190,7 @@ footer{padding:8px 0 34px;color:var(--muted);font-size:14.5px;display:flex;justi
   .person{grid-template-columns:132px 1fr}
   .person .pad{padding:20px}
   section{padding-top:48px}
-  .gallery img{height:270px}
+  .gallery img{height:180px}
 }
 </style>
 </head>
@@ -438,7 +438,7 @@ footer{padding:8px 0 34px;color:var(--muted);font-size:14.5px;display:flex;justi
 </div></section>
 <section class="pro"><div class="reviewbox">
 <div class="stars">★★★★★</div><b>4.8 on Google</b>
-<p class="sub" style="margin:10px 0 22px">Rated by our customers on Google — 17 reviews and growing.</p>
+<p class="sub" style="margin:10px 0 22px">Rated by our customers on Google — 16 reviews and growing.</p>
 <a class="dlbtn btn" href="https://www.google.com/maps/place/?q=place_id:1859621781746014" target="_blank" rel="noopener">Read our Google reviews</a>
 </div></section>
 <section class="pro" style="text-align:center">
@@ -474,7 +474,7 @@ document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
 <p style="margin-top:20px"><a class="dlbtn btn" href="https://www.google.com/maps/dir/?api=1&destination=24.866246,66.942129" target="_blank" rel="noopener">Get directions</a></p>
 </section>
 <footer>
-      <span>© 2026 ZNS Logistics, Karachi. Port to factory, one run.</span>
+      <span>© 2027 ZNS Logistics, Karachi. Port to factory, one run.</span>
       <span><a href="karachi-port-to-lahore-container-transport/">Karachi → Lahore</a> · <a href="reefer-container-transport-karachi/">Reefer transport</a> · <a href="port-to-factory-container-shifting/">Port-to-factory</a> · <a href="karachi-to-punjab-kpk-container-transport/">Karachi → Punjab &amp; KPK</a></span>
     </footer>
   </div>
